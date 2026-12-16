@@ -53,7 +53,15 @@ No server-side agent required — everything runs over your existing SSH connect
 Disabled by default. Configure in **Settings → Cloud Sync**:
 - Supports **Local folder** (e.g. Dropbox/Syncthing folder) or **WebDAV** (HTTPS required for remote endpoints).
 - Encrypts non-secret config (`hosts`, `snippets`, `app_config`) client-side with AES-256-GCM before upload — **vault secrets and master passwords never sync**.
-- Incoming changes show a preview and require confirmation before applying.
+- Incoming changes show a preview and require confirmation before applying, and partial pushes or missed restore points surface clear warnings.
+
+---
+
+## Optional Local AI Assistant
+Disabled by default. Configure in **Settings → AI Assistant** (provider settings stay reopenable at any time after enabling):
+- Point it at any **OpenAI-compatible endpoint** (loopback-only by default; remote endpoints require **HTTPS** and reject credentials embedded in the URL).
+- Optionally store an **endpoint API key** securely inside your encrypted **Vault** (never in plaintext `config.toml`).
+- Every suggested config change requires explicit **per-change approval** before anything is applied.
 
 ---
 

@@ -18,7 +18,11 @@ curl -fsSL https://raw.githubusercontent.com/mwbreur/ValkyrieSSH/main/install.sh
 ```
 - Want the terminal UI (TUI) instead, or both? Append `-s -- --tui` or `-s -- --both`.
 - Prefer manual downloads? Grab `.dmg` (Apple Silicon / Intel), `.AppImage`, `.deb`, or `.rpm` from [**Releases**](https://github.com/mwbreur/ValkyrieSSH/releases/latest).
-- **Nix:** `nix build github:mwbreur/ValkyrieSSH/packaging` (GUI) or `nix build github:mwbreur/ValkyrieSSH` (TUI).
+- **Nix:** `nix build github:mwbreur/ValkyrieSSH/packaging` (GUI) or `nix build github:mwbreur/ValkyrieSSH` (TUI). The built-in updater also detects Nix GUI installs automatically.
+
+### Android (Preview APK)
+- Download the sideloadable APK (`Valkyriessh(<version>).apk`) from [**Releases**](https://github.com/mwbreur/ValkyrieSSH/releases/latest) (`v2.7.3+` — note: `v2.7.2` had a startup crash on Android fixed in `#163`).
+- Secrets integrate with the **Android Keystore** via the JNI `KeystoreBridge`.
 
 ---
 

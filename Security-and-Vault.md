@@ -41,5 +41,6 @@ ValkyrieSSH is designed to be **fail-closed**, **local-first**, and **zero-telem
 
 ## Optional AI Assistant Privacy Guard
 - **Disabled by default** — no models are bundled, downloaded, or polled in the background.
-- Point it at any OpenAI-compatible endpoint you control (loopback-only by default).
-- Before any request leaves your machine, a built-in **privacy guard** redacts private keys, passwords, tokens, and sensitive fields from your input, and treats user-supplied logs as untrusted data.
+- Point it at any OpenAI-compatible endpoint you control (loopback-only by default; remote endpoints require **HTTPS** and reject secrets embedded in URLs).
+- Optional **endpoint API keys** are stored inside the encrypted **Credential Vault** (backed by platform-neutral secret storage, including **Android Keystore** on mobile), never in plaintext `config.toml`.
+- Before any request leaves your machine, a built-in **privacy guard** redacts private keys, passwords, tokens, and sensitive fields from your input, treats user-supplied logs as untrusted data, and requires explicit **per-change approval** for any suggested edit.

@@ -1,6 +1,6 @@
 # ⚔️ Welcome to the ValkyrieSSH Wiki
 
-**ValkyrieSSH** is a fast, native Rust + Tauri SSH client and server manager (with a full TUI companion) — dashboard, split-pane terminals, dual-pane SFTP, snippets, tunnels, Docker/Podman & systemd management, and live GPU/VRAM telemetry in one window.
+**ValkyrieSSH** is a fast, native Rust + Tauri SSH client and server manager (with a full TUI companion and an early **Android APK**) — dashboard, split-pane terminals, dual-pane SFTP, snippets, tunnels, Docker/Podman & systemd management, and live GPU/VRAM telemetry in one window.
 
 > **Zero accounts. Zero telemetry.** Your hosts, keys, and encrypted vault stay strictly on your machine.
 
