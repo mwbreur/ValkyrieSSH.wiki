@@ -13,11 +13,11 @@ A quick tour of ValkyrieSSH's core workflows and power-user features.
 
 ---
 
-## Fleet Health Scans (terminal app)
+## Fleet Health Scans (terminal app & desktop GUI)
 Read-only multi-host health snapshots — press `5`/`F5` to open the fleet screen, then `r`:
 - **Scope = dashboard tag filter:** scan every host in scope, or apply tag chips to probe a group. `x` cancels an in-flight scan; hosts that had not reported are marked `Cancelled`, never silently dropped.
 - **Health matrix & drill-down:** per-host status using the same warn/critical thresholds as your dashboard cards; `Enter` opens the drill-down pane, `Esc` returns to the dashboard.
-- **Safe by construction:** manual-run only, bounded fan-out and short probe timeouts, and no command execution anywhere on this path. A GUI matrix (#221) and approved multi-host operations (#222) are tracked next.
+- **Safe by construction:** manual-run only, bounded fan-out and short probe timeouts, and no command execution anywhere on this path. The desktop app ships the same matrix with dedicated layouts (#221); approved multi-host operations (#222) remain tracked.
 
 ---
 
