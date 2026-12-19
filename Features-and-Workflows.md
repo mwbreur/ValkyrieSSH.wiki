@@ -13,6 +13,14 @@ A quick tour of ValkyrieSSH's core workflows and power-user features.
 
 ---
 
+## Fleet Health Scans (terminal app)
+Read-only multi-host health snapshots — press `5`/`F5` to open the fleet screen, then `r`:
+- **Scope = dashboard tag filter:** scan every host in scope, or apply tag chips to probe a group. `x` cancels an in-flight scan; hosts that had not reported are marked `Cancelled`, never silently dropped.
+- **Health matrix & drill-down:** per-host status using the same warn/critical thresholds as your dashboard cards; `Enter` opens the drill-down pane, `Esc` returns to the dashboard.
+- **Safe by construction:** manual-run only, bounded fan-out and short probe timeouts, and no command execution anywhere on this path. A GUI matrix (#221) and approved multi-host operations (#222) are tracked next.
+
+---
+
 ## Split-Pane Terminals & `tmux`
 - **Layouts:** Switch between **1×1**, **1×2**, **2×1**, and **2×2** without dropping active sessions, with draggable dividers.
 - **Broadcast input:** Opt-in toggle (off by default) to type into multiple panes simultaneously, clearly indicated by a status banner.
